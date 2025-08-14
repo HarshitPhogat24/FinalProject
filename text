@@ -1,0 +1,11 @@
+/project-root
+    /img/
+        image.png
+        earbuds.jpg
+        laptop.jpg
+    index.html      # Home/Landing
+    products.html   # Product listing/Add to Cart
+    cart.html       # Cart management
+    contact.html    # Contact form
+    styles.css
+    script.js
